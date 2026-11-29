@@ -5,10 +5,10 @@
 [![npm - feraterra-mcp](https://img.shields.io/npm/v/feraterra-mcp.svg?label=npm%20feraterra-mcp)](https://www.npmjs.com/package/feraterra-mcp)
 [![npm - @feraterra/mcp](https://img.shields.io/npm/v/%40feraterra%2Fmcp.svg?label=npm%20%40feraterra%2Fmcp)](https://www.npmjs.com/package/@feraterra/mcp)
 [![npm - @feraterra/plugin-elizaos](https://img.shields.io/npm/v/%40feraterra%2Fplugin-elizaos.svg?label=npm%20%40feraterra%2Fplugin-elizaos)](https://www.npmjs.com/package/@feraterra/plugin-elizaos)
-[![PyPI - feraterra-sdk](https://img.shields.io/pypi/v/feraterra-sdk.svg)](https://pypi.org/project/feraterra-sdk/4.9.5/)
+[![PyPI - feraterra-sdk](https://img.shields.io/pypi/v/feraterra-sdk.svg)](https://pypi.org/project/feraterra-sdk/4.9.6/)
 [![Crates.io - feraterra-wire](https://img.shields.io/crates/v/feraterra-wire.svg)](https://crates.io/crates/feraterra-wire)
 [![Homebrew Tap](https://img.shields.io/badge/Homebrew-FeraTerra%2Ftap-FBB040)](https://github.com/FeraTerra/homebrew-tap)
-[![MCP Registry - io.github.FeraTerra/feraterra-sdk](https://img.shields.io/badge/MCP_Registry-v4.9.5-0A7EA4)](https://registry.modelcontextprotocol.io/v0/servers?search=FeraTerra)
+[![MCP Registry - io.github.FeraTerra/feraterra-sdk](https://img.shields.io/badge/MCP_Registry-v4.9.6-0A7EA4)](https://registry.modelcontextprotocol.io/v0/servers?search=FeraTerra)
 [![MCP Server Score](https://glama.ai/mcp/servers/FeraTerra/feraterra-sdk/badges/score.svg)](https://glama.ai/mcp/servers/FeraTerra/feraterra-sdk)
 [![15m Solvency & Uptime Canary](https://github.com/FeraTerra/status/actions/workflows/canary.yml/badge.svg)](https://github.com/FeraTerra/status/issues/1)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
@@ -46,11 +46,11 @@ Inspect live order books, verify WAL solvency in-browser with zero external CDNs
 
 | Ecosystem | Package & Version | Install / Run Command |
 | :--- | :--- | :--- |
-| **npm (MCP CLI & ESM SDK)** | [`feraterra-mcp@4.9.5`](https://www.npmjs.com/package/feraterra-mcp) · [`@feraterra/mcp@4.9.5`](https://www.npmjs.com/package/@feraterra/mcp) | `npx -y feraterra-mcp` · `npx -y feraterra-mcp --self-test` · `npm i @feraterra/mcp` |
+| **npm (MCP CLI & ESM SDK)** | [`feraterra-mcp@4.9.6`](https://www.npmjs.com/package/feraterra-mcp) · [`@feraterra/mcp@4.9.6`](https://www.npmjs.com/package/@feraterra/mcp) | `npx -y feraterra-mcp` · `npx -y feraterra-mcp --self-test` · `npm i @feraterra/mcp` |
 | **npm (ElizaOS Agent Plugin)** | [`@feraterra/plugin-elizaos@1.0.2`](https://www.npmjs.com/package/@feraterra/plugin-elizaos) | `npm install @feraterra/plugin-elizaos` |
-| **PyPI (Python SDK & 24-Tool MCP)** | [`feraterra-sdk@4.9.5`](https://pypi.org/project/feraterra-sdk/4.9.5/) | `pip install feraterra-sdk==4.9.5` · `uvx feraterra-sdk==4.9.5` |
-| **crates.io (Rust `#![no_std]` Wire)** | [`feraterra-wire@4.9.5`](https://crates.io/crates/feraterra-wire) | `cargo add feraterra-wire` |
-| **Homebrew (`FeraTerra/tap`)** | [`feraterra-mcp@4.9.5`](https://github.com/FeraTerra/homebrew-tap) · [`feraterra-sdk@4.9.5`](https://github.com/FeraTerra/homebrew-tap) | `brew install FeraTerra/tap/feraterra-mcp` · `brew tap FeraTerra/tap && brew install feraterra-mcp feraterra-sdk` |
+| **PyPI (Python SDK & 24-Tool MCP)** | [`feraterra-sdk@4.9.6`](https://pypi.org/project/feraterra-sdk/4.9.6/) | `pip install feraterra-sdk==4.9.6` · `uvx feraterra-sdk==4.9.6` |
+| **crates.io (Rust `#![no_std]` Wire)** | [`feraterra-wire@4.9.6`](https://crates.io/crates/feraterra-wire) | `cargo add feraterra-wire` |
+| **Homebrew (`FeraTerra/tap`)** | [`feraterra-mcp@4.9.6`](https://github.com/FeraTerra/homebrew-tap) · [`feraterra-sdk@4.9.6`](https://github.com/FeraTerra/homebrew-tap) | `brew install FeraTerra/tap/feraterra-mcp` · `brew tap FeraTerra/tap && brew install feraterra-mcp feraterra-sdk` |
 
 ---
 
@@ -66,7 +66,7 @@ Inspect live order books, verify WAL solvency in-browser with zero external CDNs
 
 ## Multi-Language SDKs, Binary HFT Codecs & Zero-Install MCP
 
-### 1. Zero-Install Node.js MCP Client (`feraterra-mcp@4.9.5` / `@feraterra/mcp@4.9.5`), Homebrew & ElizaOS
+### 1. Zero-Install Node.js MCP Client (`feraterra-mcp@4.9.6` / `@feraterra/mcp@4.9.6`), Homebrew & ElizaOS
 
 Run the supply-chain-clean (`0` npm runtime dependencies, Node.js `>=20` built-ins) MCP `stdio` server, interactive live demo, skill installer, and ESM/TypeScript SDK directly from npm or Homebrew, or connect with zero local process to the hosted Streamable HTTP MCP endpoint:
 
@@ -103,18 +103,18 @@ npm install feraterra-mcp @feraterra/mcp @feraterra/plugin-elizaos
 }
 ```
 
-### 2. Python SDK & 24-Tool MCP Gateway (`feraterra-sdk@4.9.5`)
+### 2. Python SDK & 24-Tool MCP Gateway (`feraterra-sdk@4.9.6`)
 
-Published to PyPI via GitHub Actions OIDC Trusted Publisher with **PEP 740 cryptographic attestation provenance**, available via Homebrew (`FeraTerra/tap`), and listed in the **Official MCP Registry** as `io.github.FeraTerra/feraterra-sdk@4.9.5`:
+Published to PyPI via GitHub Actions OIDC Trusted Publisher with **PEP 740 cryptographic attestation provenance**, available via Homebrew (`FeraTerra/tap`), and listed in the **Official MCP Registry** as `io.github.FeraTerra/feraterra-sdk@4.9.6`:
 
 ```bash
-pip install feraterra-sdk==4.9.5
+pip install feraterra-sdk==4.9.6
 
 # Or install via Homebrew alongside feraterra-mcp:
 brew tap FeraTerra/tap && brew install feraterra-mcp feraterra-sdk
 
 # Or run the 24-tool local MCP / CLI gateway with zero install via uvx:
-uvx feraterra-sdk==4.9.5 --testnet --max-order-notional-usd 5000
+uvx feraterra-sdk==4.9.6 --testnet --max-order-notional-usd 5000
 ```
 
 ```python
@@ -145,7 +145,7 @@ curl -s https://testnet.feraterra.app/llms-full.txt
 
 ### 4. `#![no_std]` Rust `feraterra-wire` Crate (`crates.io`) & C++23 CMake HFT Targets (`feraterra::wire` / `feraterra::hft_client`)
 
-Install the zero-dependency `#![no_std]` Rust 1.75+ binary codec directly from [crates.io (`feraterra-wire@4.9.5`)](https://crates.io/crates/feraterra-wire), or link the header-only C++23 CMake 3.20+ `INTERFACE` targets (`feraterra::wire`, `feraterra::hft_client`) from [`FeraTerra/feraterra-sdk`](https://github.com/FeraTerra/feraterra-sdk):
+Install the zero-dependency `#![no_std]` Rust 1.75+ binary codec directly from [crates.io (`feraterra-wire@4.9.6`)](https://crates.io/crates/feraterra-wire), or link the header-only C++23 CMake 3.20+ `INTERFACE` targets (`feraterra::wire`, `feraterra::hft_client`) from [`FeraTerra/feraterra-sdk`](https://github.com/FeraTerra/feraterra-sdk):
 
 ```bash
 # Add the #![no_std] 64-byte big-endian ArenaWire & ArenaITCH Rust codec from crates.io
@@ -158,7 +158,7 @@ include(FetchContent)
 FetchContent_Declare(
   feraterra
   GIT_REPOSITORY https://github.com/FeraTerra/feraterra-sdk.git
-  GIT_TAG        v4.9.5
+  GIT_TAG        v4.9.6
 )
 FetchContent_MakeAvailable(feraterra)
 target_link_libraries(your_hft_bot PRIVATE feraterra::wire feraterra::hft_client)
@@ -170,9 +170,9 @@ target_link_libraries(your_hft_bot PRIVATE feraterra::wire feraterra::hft_client
 
 | Repository | Release / Branch | Stack | Summary |
 | :--- | :--- | :--- | :--- |
-| [**`FeraTerra/feraterra-sdk`**](https://github.com/FeraTerra/feraterra-sdk) | `v4.9.5` | Python 3 / Rust `#![no_std]` / C++23 CMake / MCP | Official zero-dependency Python SDK ([PyPI `feraterra-sdk@4.9.5`](https://pypi.org/project/feraterra-sdk/4.9.5/), PEP 740 OIDC provenance), Official MCP Registry server (`io.github.FeraTerra/feraterra-sdk@4.9.5`), `#![no_std]` Rust [`feraterra-wire@4.9.5`](https://crates.io/crates/feraterra-wire) crate on crates.io, CMake `feraterra::wire` & `feraterra::hft_client` C++23 targets, CCXT adapter, and LangChain/PydanticAI/agentskills toolkits. |
-| [**`FeraTerra/feraterra-mcp`**](https://github.com/FeraTerra/feraterra-mcp) | `v4.9.5` | Node.js `>=20` ESM / TypeScript / MCP `stdio` | Zero-dependency Node.js MCP `stdio` server ([npm `feraterra-mcp@4.9.5`](https://www.npmjs.com/package/feraterra-mcp) & [`@feraterra/mcp@4.9.5`](https://www.npmjs.com/package/@feraterra/mcp), `npx -y feraterra-mcp`, `npx -y feraterra-mcp --self-test`), Streamable HTTP proxy, portable skill installer, and ESM/TypeScript SDK with pure-BigInt `Keccak-256` + `secp256k1` solvency verification. |
-| [**`FeraTerra/homebrew-tap`**](https://github.com/FeraTerra/homebrew-tap) | `main` | Ruby / Homebrew | Official Homebrew tap (`brew tap FeraTerra/tap && brew install feraterra-mcp feraterra-sdk`) distributing checksum-verified `feraterra-mcp@4.9.5` and `feraterra-sdk@4.9.5` formulae for macOS and Linux. |
+| [**`FeraTerra/feraterra-sdk`**](https://github.com/FeraTerra/feraterra-sdk) | `v4.9.6` | Python 3 / Rust `#![no_std]` / C++23 CMake / MCP | Official zero-dependency Python SDK ([PyPI `feraterra-sdk@4.9.6`](https://pypi.org/project/feraterra-sdk/4.9.6/), PEP 740 OIDC provenance), Official MCP Registry server (`io.github.FeraTerra/feraterra-sdk@4.9.6`), `#![no_std]` Rust [`feraterra-wire@4.9.6`](https://crates.io/crates/feraterra-wire) crate on crates.io, CMake `feraterra::wire` & `feraterra::hft_client` C++23 targets, CCXT adapter, and LangChain/PydanticAI/agentskills toolkits. |
+| [**`FeraTerra/feraterra-mcp`**](https://github.com/FeraTerra/feraterra-mcp) | `v4.9.6` | Node.js `>=20` ESM / TypeScript / MCP `stdio` | Zero-dependency Node.js MCP `stdio` server ([npm `feraterra-mcp@4.9.6`](https://www.npmjs.com/package/feraterra-mcp) & [`@feraterra/mcp@4.9.6`](https://www.npmjs.com/package/@feraterra/mcp), `npx -y feraterra-mcp`, `npx -y feraterra-mcp --self-test`), Streamable HTTP proxy, portable skill installer, and ESM/TypeScript SDK with pure-BigInt `Keccak-256` + `secp256k1` solvency verification. |
+| [**`FeraTerra/homebrew-tap`**](https://github.com/FeraTerra/homebrew-tap) | `main` | Ruby / Homebrew | Official Homebrew tap (`brew tap FeraTerra/tap && brew install feraterra-mcp feraterra-sdk`) distributing checksum-verified `feraterra-mcp@4.9.6` and `feraterra-sdk@4.9.6` formulae for macOS and Linux. |
 | [**`FeraTerra/feraterra-quant-bots`**](https://github.com/FeraTerra/feraterra-quant-bots) | `v1.2.1` | Python 3 / Docker / Quant Gateways | Containerized Ring-1 Market Maker (`quote_peg_mode=3` oracle mark peg + inventory skew + Rolling `MMP`), `$0`-capital Flash-Arb & `30 bps` Liquidation Searcher, self-custodial TradingView relay, VeighNa (`vnpy`) / Freqtrade / NautilusTrader gateways, and latency/solvency benchmarks. |
 | [**`FeraTerra/elizaos-plugin-feraterra`**](https://github.com/FeraTerra/elizaos-plugin-feraterra) | `v1.0.2` | TypeScript / ESM / ElizaOS | Zero-dependency ElizaOS plugin ([npm `@feraterra/plugin-elizaos@1.0.2`](https://www.npmjs.com/package/@feraterra/plugin-elizaos)) providing market discovery, L2/L3 orderbooks, stateless `POST /order/preview`, Gladiator leaderboard queries, and client-side `ARENA_LEDGER_TIP_V2_1` solvency verification. |
 | [**`FeraTerra/status`**](https://github.com/FeraTerra/status) | `main` | Python 3.12 / GitHub Actions | Automated 15-minute synthetic uptime and cryptographic solvency (`ARENA_LEDGER_TIP_V2_1` `Keccak-256` + `secp256k1` `ecrecover` & `GET /status` `feraterra_public_status_v1` telemetry) canary publishing live telemetry to [Issue #1](https://github.com/FeraTerra/status/issues/1). |
