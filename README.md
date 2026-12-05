@@ -19,3 +19,4 @@
 - [**FeraTerra/hyperliquid-backtest-sim**](https://github.com/FeraTerra/hyperliquid-backtest-sim) — Hyperliquid `ETH-PERP` / `BTC-PERP` ALO backtester template + Google Colab notebook.
 - [**FeraTerra/quant-execution-skill**](https://github.com/FeraTerra/quant-execution-skill) — `SKILL.md` & Cursor `.mdc` rules (`npx skills add FeraTerra/quant-execution-skill`) for auditing trading bots.
 - [**FeraTerra/feraterra-benchmarks**](https://github.com/FeraTerra/feraterra-benchmarks) — Cross-OS GitHub Actions CI regression gates.
+- [**FeraTerra/ci-gate-action**](https://github.com/FeraTerra/ci-gate-action) — Composite GitHub Action (`uses: FeraTerra/ci-gate-action@v1`) for pull-request L3 FIFO regression gates and `$GITHUB_STEP_SUMMARY` scorecards.
