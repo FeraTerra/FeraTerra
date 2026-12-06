@@ -3,6 +3,7 @@
 **Queue-Accurate Local C++23 L3 FIFO Shadow-CLOB & Execution Simulator for Polymarket, Hyperliquid, and Crypto Trading Bots.**
 
 - **Website & Live C++23 Sandbox:** [https://feraterra.app](https://feraterra.app)
+- **Live Hyperliquid `0x` & Polymarket CSV Execution Audit:** [https://feraterra.app/audit](https://feraterra.app/audit)
 - **PyPI (`pip install feraterra`):** [https://pypi.org/project/feraterra/](https://pypi.org/project/feraterra/)
 - **Official MCP Registry:** [`io.github.FeraTerra/mcp-server-feraterra`](https://registry.modelcontextprotocol.io/v0/servers?search=feraterra)
 - **Polymarket Fee & Queue Calculator:** [https://feraterra.app/tools/polymarket-fee-calculator](https://feraterra.app/tools/polymarket-fee-calculator)
